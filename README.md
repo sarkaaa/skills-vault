@@ -10,4 +10,23 @@ Skills are markdown files (`SKILL.md`) the agent reads on demand to gain special
 
 | Skill | Description |
 |-------|-------------|
-| [`pw-setup`](pw-setup/.skills/SKILL.md) | Scaffold a Playwright E2E project with pnpm, Biome, Husky, commitlint, and dotenv |
+| [`pw-setup`](skills/pw-setup/SKILL.md) | Scaffold a Playwright E2E project with pnpm, Biome, Husky, commitlint, and dotenv |
+
+## Using a skill on your machine
+
+Skills must be placed in `~/.cursor/skills/` to be available across all your projects.
+
+Copy the skill directory you want:
+
+```bash
+cp -r skills/<skill-name> ~/.cursor/skills/
+```
+
+Example (`pw-setup` skill):
+
+```bash
+cp -r skills/pw-setup ~/.cursor/skills/
+```
+
+Cursor picks up new skills automatically — no restart needed. The agent will start applying the skill whenever the trigger conditions in its description are met. ✨
+

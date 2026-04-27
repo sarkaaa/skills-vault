@@ -1,0 +1,51 @@
+{
+  "$schema": "https://biomejs.dev/schemas/1.x/schema.json",
+  "organizeImports": { "enabled": true },
+  "linter": {
+    "enabled": true,
+    "rules": {
+      "recommended": true,
+      "a11y": {
+        "noRedundantAlt": "error",
+        "useAltText": "error",
+        "useButtonType": "error"
+      },
+      "nursery": {
+        "useSortedClasses": "error",
+        "noPlaywrightMissingAwait": "error",
+        "noPlaywrightUselessAwait": "error",
+        "noPlaywrightForceOption": "error",
+        "noPlaywrightWaitForSelector": "error"
+      },
+      "correctness": {
+        "noUnusedImports": "error",
+        "noUnusedVariables": "error",
+        "noUnusedFunctionParameters": "error",
+        "useJsxKeyInIterable": "error"
+      },
+      "complexity": {
+        "noForEach": "error"
+      },
+      "style": {
+        "useTemplate": "error",
+        "noParameterAssign": "error",
+        "noNonNullAssertion": "warn",
+        "useConsistentArrayType": "error"
+      },
+      "suspicious": {
+        "noConsole": "warn",
+        "noExplicitAny": "error"
+      }
+    }
+  },
+  "formatter": {
+    "enabled": true,
+    "indentStyle": "space",
+    "indentWidth": 2,
+    "lineWidth": 160,
+    "useEditorconfig": true
+  },
+  "files": {
+    "ignore": ["node_modules", "playwright-report", "test-results"]
+  }
+}
